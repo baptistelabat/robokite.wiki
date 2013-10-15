@@ -3,7 +3,7 @@
 # Unit test
 
 Mechanical parts
-The mechanical parts were tested thanks to a simulation bench were the kite was simulated by some loads made by hanging bottles of waters.
+The mechanical parts were tested thanks to a simulation bench where the kite was simulated by some loads made by hanging bottles of waters.
 
 Computer vision algorithms
 The computer vision algorithms were tested with recorded video of flying kites.
@@ -38,7 +38,7 @@ Check the wind fluctuations in force and direction.
 Check that there is plenty of space for flight
 Check there is no risk of rain, snow or lightning
 Check there is no flying sand
-Check there is no écume
+Check there is no foam
 
 Check system is able to launch kite
 
