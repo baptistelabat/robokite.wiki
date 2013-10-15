@@ -1,4 +1,4 @@
-# One-side bar to help navigation
+# Main pages
 
 1. [[Project Presentation]]
 
