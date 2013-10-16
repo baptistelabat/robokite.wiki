@@ -172,6 +172,9 @@ Armand Torre project http://innovkiteboat.com/?page_id=126
 
 Beyond the Sea project, by French sailor Yves Parlier http://www.supmaritime.fr/pdf/Beyond_the_sea.pdf
 
+http://www.kiteboat.co.uk/4642/index.html
+
+The quadsurfer and kitecat http://www.youtube.com/watch?v=f1KQsWDGOI8&feature=player_embedded#t=24
 
 ## =Autostable
 
