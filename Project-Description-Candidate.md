@@ -1,35 +1,34 @@
 # This page is a copy of the project description page which is available only to administer
+A fork of the robokite project aiming to provide an open source platform to control kites
 
-This project is just starting. It aims to provide tools or interface between existing tools to control big kites in a few years.
-Applications vary from ship propulsion to Airborne Wind Energy, through arstistic control.
+This project started in 2013. It aims to provide tools or interface between existing tools to control big kites in a few years. Applications vary from ship propulsion to Airborne Wind Energy, through arstistic control.
 
 The first step is to design a simple kite control system:
-- inexpensive
-- adaptable to any small kite
-- based on a community of users
 
-The solutions which will be tested:
-- recycled motors + arduino for controllers
-- webcam + openCV for kite position sensing
-- raspberry pi as hardware
-- ROS (Robot Operating System) as development platform
-- a browser with HTML5 as interface
-- python as scripting langage
-- gazebo as simulator
-- a flight dynamic model to be chosen (JSBSim ?)
+inexpensive
+adaptable to any small kite
+based on a community of users 
 
-The project will host the documentation and source code.
-Please use the following command to get the documentation offline:
+The solutions which are tested:
 
-git clone http://wiki.robokite.googlecode.com/git
+Mobile phone (webcam, accelerometer, magnetometer) for kite position sensing
+Wifi streaming to a computer and processing whith python (simplecv) in a first step
+Processing with OpenCV for Android them streaming to reduce latency.
+A python tornado server
+A browser with HTML5 as interface (websocket for real time, slider for controls, webgl for visualization)
+Serial NMEA communication
+Arduino as a DAC (Digital-Analog Converter)
+Sabertooth as motor control card
+Recycled cordless drill as motor
+
+The project will host the documentation and source code. Please use the following command to get the documentation offline:
+
+git clone https://github.com/baptistelabat/robokite.wiki.git
 
 Please use the following command to get the code:
 
-git clone https://nautilabs@code.google.com/p/robokite/ 
-
+git clone https://github.com/baptistelabat/robokite.git
 
 This project was initiated by Baptiste LABAT from Nautilabs (french maritime consultancy).
 
-Please mail nautilabs@gmail.com to be involved.
-
-<wiki:gadget url="http://google-code-feed-gadget.googlecode.com/svn/trunk/gadget.xml" up_feeds="http://robokite.blogspot.fr/atom.xml" width="780"  height="340" border="0" up_showaddbutton="0"/>
+Please mail nautilabs@gmail.com to be involved. 
