@@ -26,16 +26,16 @@ Raspberry pi: the easiest way is to follow http://www.instructables.com/id/Raspb
 
 ## Computer
 
-- Install all the dependencies
+- Install all the dependencies (You might need administrator rights)
 - Install and configure [Arduino](http://arduino.cc/en/Main/Software) (tested with version 1.0.1)
-- Install [python 2.7](http://www.python.org/download/releases/2.7.5/)
-- Install [numpy and scipy](http://www.scipy.org/install.html)
+- Install [python 2.7](http://www.python.org/download/releases/2.7.6/)
+- Install [numpy and scipy](http://www.scipy.org/install.html). You can install with anaconda for example
 - Install [simpleCV 1.3](http://www.simplecv.org/download)
-- Install [pySerial 2.6](https://pypi.python.org/pypi/pyserial)
-- Install [h5py 2.1.3](http://code.google.com/p/h5py/downloads/list) (optional)
+- Install [pySerial 2.7](https://pypi.python.org/pypi/pyserial)
+- Install [h5py 2.1.3](http://code.google.com/p/h5py/downloads/list) (optional). Select based on python version
 - Install and configure [git](http://git-scm.com/downloads)
 - Download the sources with
-   git clone https://nautilabs@code.google.com/p/robokite/ 
+   git clone https://github.com/baptistelabat/robokite.git 
 - Run setup.py (do not exist yet!)
 
 - Open Arduino IDE.
