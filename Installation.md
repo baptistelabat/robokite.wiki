@@ -18,7 +18,8 @@ Raspberry pi: the easiest way is to follow http://www.instructables.com/id/Raspb
 ## Mobile phone
 
 - Android
-- Install [Ip Webcam application](https://play.google.com/store/apps/details?id=com.pas.webcam)
+- Install [Ip Webcam application](https://play.google.com/store/apps/details?id=com.pas.webcam).
+This application is free but not open source. Feel free to donate and ask the developper to open it! http://ip-webcam.appspot.com/
 - Install [ https://play.google.com/store/apps/details?id=jp.ac.ehime_u.cite.sasaki.SensorUdp SensorUDP application]
 
 - Iphone
