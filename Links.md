@@ -33,6 +33,8 @@ https://fr.wikipedia.org/wiki/%C3%89olienne_a%C3%A9roport%C3%A9e
 
 A kind of free hub on Airborne Wind Energy, related to the yahoo discussion group http://www.energykitesystems.net/AWECommunityIntroVideos.html
 
+Kitemill, a famous company from Norway (Kongsberg support) www.kitemill.no/
+
 Kitelab, stable kites http://www.main.org/polycosmos/biosquat/kitetech.htm
 
 Kitegen, an italian company http://www.kitegen.com/en/
