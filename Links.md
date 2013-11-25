@@ -93,7 +93,10 @@ https://sites.google.com/site/highestwindtemp/
 
 ## Simulation
 
-The Gazebo robotic simulator http://gazebosim.org/
+The Gazebo robotic simulator http://gazebosim.org/  
+Free-kitesim, an LGPL kite simulator from TU Delft  
+https://bitbucket.org/ufechner/freekitesim  
+https://groups.google.com/forum/?hl=fr#!forum/free-kitesim
 
 ## Kite control
 
