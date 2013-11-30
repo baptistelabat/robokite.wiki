@@ -17,6 +17,7 @@ Develop feedback sensors
 - Find how to measure kite control bar position (rotation and angle of attack control)
 - Find how to integrate force sensors
 - Make data fusion
+- Find how to fix the mobile camera on the line
 
 Improve the computer vision algorithm
 - Improve the algorithm when background is not the sky
@@ -35,9 +36,11 @@ Realize 3D simulator
 - Implement kite dynamics
 
 Develop control laws
-- Zenith mode
-- Track mode
+- Closed loop control of steering bar position (to replace Kangaroo card)
+- Zenith mode (PID)
+- Track mode (PID + model)
 - Relative to horizon mode
+- Develop model parameters identification
 
 Add feedback of the effective control mode of the Arduino
 
