@@ -56,3 +56,6 @@ Test USB On The Go
 Add yamlrecording of parameters
 
 Test the possibility to add svg information above a video for aumented reality
+
+Check normative requirements
+Ensure waterproofness
