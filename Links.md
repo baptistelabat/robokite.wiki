@@ -100,7 +100,7 @@ https://groups.google.com/forum/?hl=fr#!forum/free-kitesim
 
 ## Kite control
 
-A Zurich Master thesis http://students.asl.ethz.ch/upl_pdf/41-report.pdf
+A Zurich Master thesis http://students.asl.ethz.ch/upl_pdf/41-report.pdf http://control.ee.ethz.ch/~awe/
 
 A thesis from Leuven University : Modelling and control of rotational
 start-up phase of tethered aeroplanes for
