@@ -12,23 +12,24 @@ Bodies list:
 - 1: top bridle (at leading edge) of length alpha*c
 - 2: bottom bridle (at trailing edge) of lenght beta*c
 - 3: kite of chord c (alpha+beta>1)
-<img src="http://latex.codecogs.com/svg.latex?1+sin(x)" border="0"/>
 
-**<math>c      = \sqrt{a^2+b^2-2ab\cos\gamma}</math>
-**<math>\alpha = \frac\pi2 - \frac\gamma2 + \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)</math>
-**<math>\beta  = \frac\pi2 - \frac\gamma2 - \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)</math>
-**<math>S      = \frac12 ab\sin\gamma</math>
+<img src="http://latex.codecogs.com/svg.latex?c=\sqrt{a^2+b^2-2ab\cos\gamma}" border="0"/>
 
+<img src="http://latex.codecogs.com/svg.latex?\alpha= \frac\pi2 - \frac\gamma2 + \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" border="0"/>
+
+<img src="http://latex.codecogs.com/svg.latex?\beta  = \frac\pi2 - \frac\gamma2 - \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" border="0"/>
+
+<img src="http://latex.codecogs.com/svg.latex?S      = \frac12 ab\sin\gamma" border="0"/>
 
 Assumptions:
 - Weight is neglected (light kite and strong wind, or no gravity)
 - Buoyancy is neglected (thin kite and strong wind, or no gravity)
-- Wind speed V is uniform (kite small compared to shear layer or no ground effct at all)
+- Wind speed V is uniform (kite small compared to shear layer or no ground effect at all)
 - The kite is rigid
 
 With this assumption, the problem is invariant by rotation around the wind direction. If we consider an equilibrium, the only remaining point is the kite pitch angle.
 
-Forces acting on kite
+Forces acting on kite:
 - Aerodynamic force (can be decomposed in lift, drag and torque at aerodynamic center based on wind direction)
 - Line tension
 
@@ -41,12 +42,12 @@ The aerodynamic force can be described by the pitching moment, lift and coeffici
 q=1/2*rho*V^2
 L = q*S*CL(alpha), D = q*S*CD(alpha), M = q*S*CM
 
-Conclusion (under above assumptions)
+Conclusion (under above assumptions):  
 - Angle of static equilibrium does not change with apparend wind speed
 - Force in the tether is proportional to q*S
 - The direction of the force acting on ground is defined by the anchor and center of pressure.
 
-Algorithm:
+Algorithm:  
 For each angle of attack, compute lift and drag coefficient, and corresponding angle ("finesse")
 Compute the lever arm of the force l=M/sqrt(L^2+D^2)
 Find the center of pressure position offset from aerodynamic center knowing that cos(AoA-atan(CD/CL)) = l/d
@@ -57,8 +58,8 @@ Find the center of pressure position offset from aerodynamic center knowing that
 
 # 1 dof: elevation
 
-Force acting
-Lift , drag, torque
+Force acting:  
+Lift , drag, torque  
 Weight is neglected
 
 Lift, drag and torque are vayring with Vw*Vw (with Vw, wind velocity).
@@ -68,7 +69,7 @@ As they are the only considered force, we can say that the equilibrium angle is 
 We consider a kite with only one degree of freedom, its elevation. 
 The kinematic model can be reduced to 2D and is composed of:
 
-Bodies list:
+Bodies list:  
 - 0: the ground
 - 1: the line (rigid body)
 - 2: the kite (rigid body)
