@@ -38,19 +38,21 @@ Note: The aerodynamic force can alternatively be described by the lift, drag, an
 The aerodynamic force can be described by the pitching moment, lift and coefficients.
 
 Assumption 2:
-The aerodynamic force can be described by the pitching moment, lift and coefficients (wind speed considered in a defined range, which ensures a defined range of Reynolds number, which ensures non changing flow regime).
-q=1/2*rho*V^2
-L = q*S*CL(alpha), D = q*S*CD(alpha), M = q*S*CM
+The aerodynamic force can be described by the pitching moment, lift and coefficients (wind speed considered in a defined range, which ensures a defined range of Reynolds number, which ensures non changing flow regime).  
+<img src="http://latex.codecogs.com/svg.latex?q = \frac12.\rho.V^2" border="0"/>  
+<img src="http://latex.codecogs.com/svg.latex?L = q.S.CL(\alpha)" border="0"/>  
+<img src="http://latex.codecogs.com/svg.latex?D = q.S.CD(\alpha)" border="0"/>  
+<img src="http://latex.codecogs.com/svg.latex?M = q.S.CM" border="0"/>  
 
 Conclusion (under above assumptions):  
 - Angle of static equilibrium does not change with apparend wind speed
-- Force in the tether is proportional to q*S
+- Force in the tether is proportional to q.S
 - The direction of the force acting on ground is defined by the anchor and center of pressure.
 
 Algorithm:  
-For each angle of attack, compute lift and drag coefficient, and corresponding angle ("finesse")
-Compute the lever arm of the force l=M/sqrt(L^2+D^2)
-Find the center of pressure position offset from aerodynamic center knowing that cos(AoA-atan(CD/CL)) = l/d
+- For each angle of attack, compute lift and drag coefficient, and corresponding angle ("finesse")
+- Compute the lever arm of the force <img src="http://latex.codecogs.com/svg.latex?l=M/\sqrt(L^2+D^2)" border="0"/> 
+- Find the center of pressure position offset from aerodynamic center knowing that cos(AoA-atan(CD/CL)) = l/d
 
 
 
@@ -59,10 +61,10 @@ Find the center of pressure position offset from aerodynamic center knowing that
 # 1 dof: elevation
 
 Force acting:  
-Lift , drag, torque  
-Weight is neglected
+- Lift , drag, torque  
+- Weight is neglected
 
-Lift, drag and torque are vayring with Vw*Vw (with Vw, wind velocity).
+Lift, drag and torque are varying with Vw^2 (with Vw, wind velocity).
 As they are the only considered force, we can say that the equilibrium angle is independant of the wind speed.
 
 
@@ -85,7 +87,7 @@ We consider the drag to be of the form D=D0+f(AoA) with f(0)=0 with f a continou
 We consider the lift to be of the form L=g(AoA) with g a continuous crescent function from g(0)=0 till a given angle of attack, then decreasing with g(pi/2) = 0
 The Angle of Attack is AoA = AoK-elevation
 
-The equilibrium condition is tan(elevation)=L/D=g(AoK-elevation)/(D0+f(AoK-elevation)
+The equilibrium condition is <img src="http://latex.codecogs.com/svg.latex?tan(elevation)=L/D=\frac{g(AoK-elevation)}{D0+f(AoK-elevation)}" border="0"/> 
 The function tan(elevation) is going from 0 to infinity
 The function g(x)/(DO+f(x)
 
