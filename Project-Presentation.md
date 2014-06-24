@@ -2,7 +2,7 @@
 
 # Introduction
 
-This project is intended to provide :
+This project is intended to provide:
 
 - general documentation about kites (design, modeling, control, applications)
 - documentation of the designs for the hardware of kite control systems
