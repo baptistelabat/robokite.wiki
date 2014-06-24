@@ -6,11 +6,11 @@ This page presents the project vision and requirements
 
 # Vision
 
-The first motivation of this project was the pertinence to reuse wind power for ship propulsion in relation with the peak oil.
+The first motivation of this project was the pertinence to reuse wind power for ship propulsion in relation with the peak oil.  
 Kite propulsion presents several advantages compared to classical sails.
-This is already used by a commercial project aiming cargo ships.
-However, the system is not widespread due to high cost and conservatism among shipowner.
-However, in recent years kitesurfing has known a huge development. As a result many power kites are available.
+This is already used by a commercial project aiming cargo ships.  
+However, the system is not widespread due to high cost and conservatism among shipowner.  
+However, in recent years kitesurfing has known a huge development. As a result many power kites are available.  
 Open hardware has also known a fast development which enabled to divide cost by an order.
 Mass production has also enabled the production of costless pico helicopter, thanks to gyrostabilisation.
 
