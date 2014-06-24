@@ -6,6 +6,14 @@ The following solution is retained:
 - Fixed power (as option)
 - Ground (not suspended) actuators
 
+# v0.5
+This version is a major evolution. The prototype development spread from December 2013 to July 2014.
+It aims at controlling a kitesurfing wing with two motor (one for steering, of for depower).
+The addition of depower control was found necessary during field tests. Due to turbulence, the control of the kite was sometimes lost, as it was not possible to change the angle of attack on previous version.  
+A sensor was specifically designed to measure the depower, and a pulley system to be able to control independently steering and power.
+
+![v0.5](http://2.bp.blogspot.com/-qCvawzyvuhw/U59wOKt_umI/AAAAAAAAAh8/uRY4uU6uFw8/s1600/DSC03464.JPG)
+
 # v0.4
 
 The motor position was changed to have a more compact solution (according to Mawuko advice). As a result the tension line are no more balanced, and some ball bearings where added to transfer effort to stocks. The main stick which was holding the camera was suppressed. 
