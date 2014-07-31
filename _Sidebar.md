@@ -10,7 +10,7 @@
 
 1. [[Tests]]
 
-1. [[Simulator]]
+1. [[Simulators]]
 
 1. [[Deployment]]
 
