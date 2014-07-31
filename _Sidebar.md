@@ -12,7 +12,7 @@
 
 1. [[Simulators]]
 
-1. [[Deployment]]
+1. [[Installation]]
 
 1. [[Task List]]
 
