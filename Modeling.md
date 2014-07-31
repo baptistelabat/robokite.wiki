@@ -1,10 +1,10 @@
-# This page presents different level of kite modeling, from 1 to 5 dof (degree of freedom)
+This page presents different level of kite modeling, from 1 to 5 dof (degree of freedom)
 
 # 1 dof: bridle point equilirium
 
 We consider the kite and bridle system.
-The bridle point is directly anchored to the ground (only 3 dof remaining)
-The kite is assumed to have a plane of symmetry
+The bridle point is directly anchored to the ground (only 3 dof remaining).
+The kite is assumed to have a plane of symmetry.
 
 
 Bodies list:
@@ -35,10 +35,8 @@ Forces acting on kite:
 
 Note: The aerodynamic force can alternatively be described by the lift, drag, and center of pressure position (both lift and drag can not be zero)
 
-The aerodynamic force can be described by the pitching moment, lift and coefficients.
-
 Assumption 2:
-The aerodynamic force can be described by the pitching moment, lift and coefficients (wind speed considered in a defined range, which ensures a defined range of Reynolds number, which ensures non changing flow regime).  
+The aerodynamic force can be described by the pitching moment, lift and drag coefficients (wind speed considered in a defined range, which ensures a defined range of Reynolds number, which ensures non changing flow regime).  
 <img src="http://latex.codecogs.com/svg.latex?q = \frac12.\rho.V^2" border="0"/>  
 <img src="http://latex.codecogs.com/svg.latex?L = q.S.CL(\alpha)" border="0"/>  
 <img src="http://latex.codecogs.com/svg.latex?D = q.S.CD(\alpha)" border="0"/>  
@@ -50,7 +48,7 @@ Conclusion (under above assumptions):
 - The direction of the force acting on ground is defined by the anchor and center of pressure.
 
 Algorithm:  
-- For each angle of attack, compute lift and drag coefficient, and corresponding angle ("finesse")
+- For each angle of attack, compute lift and drag coefficient, and corresponding angle (glide ratio)
 - Compute the lever arm of the force <img src="http://latex.codecogs.com/svg.latex?l=M/\sqrt(L^2+D^2)" border="0"/> 
 - Find the center of pressure position offset from aerodynamic center knowing that cos(AoA-atan(CD/CL)) = l/d
 
