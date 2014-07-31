@@ -22,4 +22,4 @@
 
 1. [[Calendar]]
 
-1. [[Acknowledgement]]
+1. [[Acknowledgment]]
