@@ -20,6 +20,7 @@ https://github.com/baptistelabat/kiteEnergySimulator
  
 # Simulator to be developed
 
+Parts of the equation can be found in the [modeling page](https://github.com/baptistelabat/robokite/wiki/Modeling)
 ## Objective
 
 The idea is not to make a simulator from scratch but to reuse existing environment and add only physical model into it.
