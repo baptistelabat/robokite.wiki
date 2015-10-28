@@ -11,8 +11,8 @@ Kite propulsion presents several advantages compared to classical sails.
 This is already used by a commercial project aiming cargo ships.  
 However, the system is not widespread due to high cost and conservatism among shipowner.  
 However, in recent years kitesurfing has known a huge development. As a result many power kites are available.  
-Open hardware has also known a fast development which enabled to divide cost by an order.
-Mass production has also enabled the production of costless pico helicopter, thanks to gyrostabilisation.
+Open hardware has also known a fast development which enabled to divide cost by an order of magnitude.
+Mass production has also enabled the production of costless pico helicopter or quadcopter, thanks to gyrostabilisation.
 
 
 
@@ -21,7 +21,7 @@ Mass production has also enabled the production of costless pico helicopter, tha
 ## Open Source Licence
 
 We are bored with reinventing the wheel every morning. Internet enables to reuse work already done by others and to save time. But users have to contribute back.
-However, funding is necessary to support development, which might come from a commercial activity. Companies should not be affraid by open source.
+However, funding is necessary to support development, which might come from a commercial activity. Companies should not be afraid of open source.
 
 ## Reuse
 
