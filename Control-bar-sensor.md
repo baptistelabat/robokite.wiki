@@ -16,10 +16,10 @@ A 9V battery is used
 
 Processing
 An arduino nano board is used to read the potentiometers values and send them via RF link.
-The arduino sketch is here
+The arduino sketch is [here](https://github.com/baptistelabat/robokite/tree/master/Arduino/KiteBarUnit2)
 
 Support:
-The pieces were made of wood, and laser cut. 
+Some pieces are made of wood, and laser cut. Some are 3D printed. The files can be found [here](https://github.com/baptistelabat/robokite/tree/master/Hardware/KiteBarUnit)
 
 
 
