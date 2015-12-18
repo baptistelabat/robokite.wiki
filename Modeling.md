@@ -13,13 +13,13 @@ Bodies list:
 - 2: bottom bridle (at trailing edge) of lenght beta*c
 - 3: kite of chord c (alpha+beta>1)
 
-<img src="http://latex.codecogs.com/svg.latex?c=\sqrt{a^2+b^2-2ab\cos\gamma}" border="0"/>
+<img src="http://www.sciweavers.org/tex2img.php?eq=c%3D%5Csqrt%7Ba%5E2%2Bb%5E2-2ab%5Ccos%5Cgamma%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="c=\sqrt{a^2+b^2-2ab\cos\gamma}" width="210" height="26" />
 
-<img src="http://latex.codecogs.com/svg.latex?\alpha= \frac\pi2 - \frac\gamma2 + \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" border="0"/>
+<img src="http://www.sciweavers.org/tex2img.php?eq=%5Calpha%3D%20%5Cfrac%5Cpi2%20-%20%5Cfrac%5Cgamma2%20%2B%20%5Carctan%5Cleft%28%5Cfrac%7Ba-b%7D%7Ba%2Bb%7D%5Ccot%5Cfrac%5Cgamma2%5Cright%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\alpha= \frac\pi2 - \frac\gamma2 + \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" width="282" height="47" />
 
-<img src="http://latex.codecogs.com/svg.latex?\beta  = \frac\pi2 - \frac\gamma2 - \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" border="0"/>
+<img src="http://www.sciweavers.org/tex2img.php?eq=%5Cbeta%20%20%3D%20%5Cfrac%5Cpi2%20-%20%5Cfrac%5Cgamma2%20-%20%5Carctan%5Cleft%28%5Cfrac%7Ba-b%7D%7Ba%2Bb%7D%5Ccot%5Cfrac%5Cgamma2%5Cright%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\beta  = \frac\pi2 - \frac\gamma2 - \arctan\left(\frac{a-b}{a+b}\cot\frac\gamma2\right)" width="281" height="47" />
 
-<img src="http://latex.codecogs.com/svg.latex?S      = \frac12 ab\sin\gamma" border="0"/>
+<img src="http://www.sciweavers.org/tex2img.php?eq=S%20%20%20%20%20%20%3D%20%5Cfrac12%20ab%5Csin%5Cgamma&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="S      = \frac12 ab\sin\gamma" width="114" height="43" />
 
 Assumptions:
 - Weight is neglected (light kite and strong wind, or no gravity)
