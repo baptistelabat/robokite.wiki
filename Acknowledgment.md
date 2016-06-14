@@ -42,5 +42,7 @@ Emmanuel DU PONTAVICE for the visit of his wind tunnel at Ladhyx (Polytechnique)
 
 [PlateformeC](http://www.plateforme-c.org/) for hosting the prototype in 2014 and [Fablabo](http://fablabo.net/wiki/Accueil) for hosting part of the documentation of the project.
 
-Edgerider for hosting 
+Edgerider/Unmonastery for hosting the kiderwind hackathon.
+
+SIREHNA for authorizing the leave-entrepreneurship year which enabled to start the project.
 
